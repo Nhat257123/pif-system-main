@@ -25,6 +25,7 @@ __pycache__/
 env/
 venv/
 ENV/
+.venv/
 
 # System
 .DS_Store

@@ -14,41 +14,26 @@
   • RAM tối thiểu: 4GB
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  B. CÀI ĐẶT LẦN ĐẦU (chỉ làm 1 lần)
+  B. CÀI ĐẶT NHANH (Mì ăn liền)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  1. Giải nén file ZIP vào thư mục: vd. C:\PIF_System\
-  2. Đảm bảo cấu trúc thư mục như sau:
-
-     PIF_System\
-     ├── app.py
-     ├── pif_backend.py
-     ├── requirements.txt
-     ├── run_pif.bat
-     ├── backup_pif.bat
-     ├── doi_mat_khau.bat
-     ├── HUONG_DAN.txt          ← file này
-     ├── .streamlit\
-     │   └── config.toml
-     ├── 1.4_ban_cong_bo_...docx
-     ├── 1.5_cong_bo_an_toan...docx
-     ├── 1.6_tom_tat_...docx
-     ├── 1.7_bao_cao_...docx
-     ├── 2.10_du_lieu_...docx
-     ├── 4.15_bao_cao_...docx
-     └── 4.18.1_bao_cao_...docx
-
-  3. Đặt 7 file template .docx vào CÙNG thư mục với app.py
-     (như sơ đồ trên).
+  1. Giải nén toàn bộ thư mục vào ổ đĩa mong muốn.
+  2. KHÔNG CẦN CÀI ĐẶT THỦ CÔNG các thư viện Python.
+  3. Chỉ cần đảm bảo máy đã có Python 3.10+ (có tick "Add to PATH").
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  C. KHỞI ĐỘNG ỨNG DỤNG
+  C. KHỞI ĐỘNG ỨNG DỤNG (1 CLICK)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  1. Double-click vào file: run_pif.bat
-  2. Cửa sổ đen (CMD) sẽ hiện ra và tự động:
-     • Cài đặt thư viện (lần đầu mất 1–3 phút)
-     • Khởi động server
-  3. Trình duyệt tự động mở tại: http://localhost:8501
-     (nếu không tự mở, gõ địa chỉ này vào Chrome/Edge)
+  1. Double-click vào file: start_pif.bat
+  
+  2. Trong lần đầu chạy: 
+     - Hệ thống sẽ tự động tạo môi trường ảo (.venv).
+     - Hệ thống tự tải toàn bộ thư viện cần thiết.
+     - (Quá trình này mất khoảng 1-2 phút tùy tốc độ mạng).
+
+  3. Từ lần thứ 2 trở đi: 
+     - Ứng dụng sẽ khởi động ngay lập tức (mất ~3 giây).
+
+  4. Truy cập trình duyệt: http://localhost:8501
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   D. TÀI KHOẢN MẶC ĐỊNH (ĐỔI NGAY SAU KHI CÀI!)
